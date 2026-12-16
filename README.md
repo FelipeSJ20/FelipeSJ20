@@ -18,7 +18,8 @@ Career-transitioning **Data Analyst** based in Quarteira, Portugal, currently co
 
 <details>
 <summary>🇵🇹 Versão em Português</summary>
-# Olá, sou o Felipe Silva de Jesus 👋
+
+- # Olá, sou o Felipe Silva de Jesus 👋
 
 Profissional em transição de carreira para **Análise de Dados**, sediado em Quarteira, Portugal, com formação intensiva na **TripleTen** (a avançar no módulo de **Automação**: pipelines de dados, Dash e Tableau) e base em operações, ensino de informática e atendimento ao cliente.
 
@@ -35,4 +36,5 @@ Profissional em transição de carreira para **Análise de Dados**, sediado em Q
 ## 📫 Contacto
 - **LinkedIn:** [felipe-silva-de-jesus-53562b433](https://www.linkedin.com/in/felipe-silva-de-jesus-53562b433)
 - **Localização:** Quarteira, Portugal
+
 </details>
