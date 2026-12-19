@@ -1,40 +1,64 @@
-- # Hi, I'm Felipe Silva de Jesus 👋
+# Hi, I'm Felipe Silva de Jesus 👋
 
-Career-transitioning **Data Analyst** based in Quarteira, Portugal, currently completing an intensive Data Analytics program at **TripleTen** (advancing through the **Automation** module: data pipelines, Dash, and Tableau), backed by over eight years of experience in operations, IT instruction, and customer service.
+Career-transitioning **Junior Data Analyst** based in Quarteira, Portugal,
+completing the **Data Analytics Bootcamp at TripleTen** (May–Dec 2026),
+backed by experience in operations, IT instruction and customer service.
 
 ## 🛠️ Tools & Skills
+
 - **Languages & Data:** Python (`pandas`, `numpy`, `scipy`), SQL
-- **Visualization & Storytelling:** `matplotlib`, `seaborn`, `plotly`, Dash, Tableau
-- **Analytics & Statistics:** Conversion funnel analysis, cohort analysis, unit economics, hypothesis testing, A/A/B testing, and multiple-comparison corrections
+- **Visualization & Storytelling:** Tableau, `plotly`, `matplotlib`, `seaborn`, Streamlit
+- **Analytics & Statistics:** exploratory data analysis, conversion funnel
+  analysis, hypothesis testing, A/A/B testing
 - **Version Control:** Git & GitHub
 
 ## 📊 Featured Projects
-- **Sales Funnel & A/A/B Test Analysis (Food App):** cleaned event logs, applied a `2019-08-01` temporal cutoff for complete daily data, mapped stage-by-stage conversion rates, and evaluated font-change impact using two-proportion Z-tests with Bonferroni correction.
-- **Video Game Sales Analysis — Ice Store:** explored historical sales data, identified platform and genre trends, and generated insights to support market forecasting.
+
+- **[YouTube Trending Dashboard — Tableau Public](https://public.tableau.com/views/HistricodeVdeosemAltanoYouTube/Painel1):**
+  12,343 records across 5 regions (Nov 2017–Jun 2018). Entertainment leads
+  trending videos (27.9%); in the US, Music (15.9%) and Howto & Style
+  (10.3%) weigh far more than in other regions.
+- **[Used Vehicle Listings Dashboard](https://github.com/FelipeSJ20/analise-anuncios-veiculos):**
+  interactive Streamlit + Plotly app exploring mileage distribution and the
+  price × mileage relationship in vehicle listings.
+- **Video Game Sales Analysis — Ice Store** and **Sales Funnel & A/A/B Test
+  Analysis** (TripleTen projects, repositories being published).
 
 ## 📫 Contact
-- **LinkedIn:** [felipe-silva-de-jesus-53562b433](https://www.linkedin.com/in/felipe-silva-de-jesus-53562b433)
+
+- **LinkedIn:** https://www.linkedin.com/in/felipe-silva-de-jesus-53562b433
 - **Location:** Quarteira, Portugal
 
-<details>
-<summary>🇵🇹 Versão em Português</summary>
+---
 
-- # Olá, sou o Felipe Silva de Jesus 👋
+# Olá, sou o Felipe Silva de Jesus 👋
 
-Profissional em transição de carreira para **Análise de Dados**, sediado em Quarteira, Portugal, com formação intensiva na **TripleTen** (a avançar no módulo de **Automação**: pipelines de dados, Dash e Tableau) e base em operações, ensino de informática e atendimento ao cliente.
+Profissional em transição para **Análise de Dados**, sediado em Quarteira,
+Portugal, a concluir o **Bootcamp em Análise de Dados da TripleTen**
+(mai–dez 2026), com base em operações, ensino de informática e atendimento
+ao cliente.
 
 ## 🛠️ Ferramentas e Competências
+
 - **Linguagens & Dados:** Python (`pandas`, `numpy`, `scipy`), SQL
-- **Visualização & Storytelling:** `matplotlib`, `seaborn`, `plotly`, Dash, Tableau
-- **Análise & Estatística:** Funil de conversão, coortes, economia unitária, testes de hipóteses, testes A/A/B e correção de múltiplas comparações
+- **Visualização & Storytelling:** Tableau, `plotly`, `matplotlib`, `seaborn`, Streamlit
+- **Análise & Estatística:** análise exploratória de dados, funil de
+  conversão, testes de hipóteses, testes A/A/B
 - **Versionamento:** Git & GitHub
 
 ## 📊 Projetos em Destaque
-- **Análise de Funil de Vendas e Teste A/A/B (App de Alimentos):** limpeza de logs de eventos, corte temporal em `2019-08-01`, mapeamento de conversão por etapa e avaliação estatística com teste Z de proporções e correção de Bonferroni.
-- **Análise de Vendas de Jogos — Loja Ice:** exploração de dados históricos, identificação de tendências e apoio a projeções de mercado.
+
+- **[Dashboard de Tendências do YouTube — Tableau Public](https://public.tableau.com/views/HistricodeVdeosemAltanoYouTube/Painel1):**
+  12.343 registos em 5 regiões (nov/2017–jun/2018). Entertainment lidera os
+  vídeos em alta (27,9%); nos EUA, Music (15,9%) e Howto & Style (10,3%)
+  têm peso muito superior ao das restantes regiões.
+- **[Dashboard de Anúncios de Veículos](https://github.com/FelipeSJ20/analise-anuncios-veiculos):**
+  app interativa em Streamlit + Plotly sobre a distribuição de
+  quilometragem e a relação preço × quilometragem em anúncios de veículos.
+- **Análise de Vendas de Jogos — Loja Ice** e **Análise de Funil e Teste
+  A/A/B** (projetos TripleTen, repositórios em publicação).
 
 ## 📫 Contacto
-- **LinkedIn:** [felipe-silva-de-jesus-53562b433](https://www.linkedin.com/in/felipe-silva-de-jesus-53562b433)
-- **Localização:** Quarteira, Portugal
 
-</details>
+- **LinkedIn:** https://www.linkedin.com/in/felipe-silva-de-jesus-53562b433
+- **Localização:** Quarteira, Portugal
