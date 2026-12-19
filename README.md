@@ -21,8 +21,8 @@ backed by experience in operations, IT instruction and customer service.
 - **[Used Vehicle Listings Dashboard](https://github.com/FelipeSJ20/analise-anuncios-veiculos):**
   interactive Streamlit + Plotly app exploring mileage distribution and the
   price × mileage relationship in vehicle listings.
-- **Video Game Sales Analysis — Ice Store** and **Sales Funnel & A/A/B Test
-  Analysis** (TripleTen projects, repositories being published).
+- **[Video Game Sales Analysis — Ice Store](https://github.com/FelipeSJ20/analise-vendas-videojogos-ice):** platform lifecycle, genre profitability and regional profiles (NA/EU/JP); RPG leads in Japan (36.3%) while Action + Shooter dominate Western markets.
+- **[Sales Funnel & A/A/B Test Analysis](https://github.com/FelipeSJ20/analise-funil-teste-aab):** 47.70% global conversion, biggest drop (38.09%) from main screen to offers; no evidence the new font affected conversion (Bonferroni-corrected).
 
 ## 📫 Contact
 
@@ -55,8 +55,8 @@ ao cliente.
 - **[Dashboard de Anúncios de Veículos](https://github.com/FelipeSJ20/analise-anuncios-veiculos):**
   app interativa em Streamlit + Plotly sobre a distribuição de
   quilometragem e a relação preço × quilometragem em anúncios de veículos.
-- **Análise de Vendas de Jogos — Loja Ice** e **Análise de Funil e Teste
-  A/A/B** (projetos TripleTen, repositórios em publicação).
+- **[Análise de Vendas de Videojogos — Loja Ice](https://github.com/FelipeSJ20/analise-vendas-videojogos-ice):** ciclo de vida das plataformas, rentabilidade por género e perfis regionais (NA/EU/JP); RPG lidera no Japão (36,3%) e Action + Shooter dominam o Ocidente.
+- **[Análise de Funil e Teste A/A/B](https://github.com/FelipeSJ20/analise-funil-teste-aab):** conversão global de 47,70%, maior perda (38,09%) da tela principal para as ofertas; sem evidência de impacto da nova fonte (correção de Bonferroni).
 
 ## 📫 Contacto
 
